@@ -1,0 +1,5 @@
+*.pyc  
+*~  
+student/__pycache__
+login_env
+db.sqlite3
